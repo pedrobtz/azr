@@ -26,6 +26,6 @@ jobs:
     # Pinned to a commit rather than @v1 because this job holds a write token:
     # it commits the badge. From v1.41.0 the badge goes to badges/coverage.svg
     # on gh-pages by default, beside the pkgdown site.
-    uses: pedrobtz/r-actions/.github/workflows/coverage.yml@72ecdaf3536ed6b5984ed12815e168ee16ab8aa4 # v1.46.1
+    uses: pedrobtz/r-actions/.github/workflows/coverage.yml@b3bc92e27978352c7eaee3ebe5f65c29d38139a1 # v1.48.1
     permissions:
       contents: write
