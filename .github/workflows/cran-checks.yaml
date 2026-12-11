@@ -23,7 +23,7 @@ jobs:
       issues: write
 
   cran-accepted:
-    uses: pedrobtz/r-actions/.github/workflows/cran-accepted.yml@e0f5a6f73e9113dea554684094f5775a0227608b # v1.52.0
+    uses: pedrobtz/r-actions/.github/workflows/cran-accepted.yml@45cfa07adfc8f1a981df10c8c7006e14fa931cf1 # v1.56.0
     permissions:
       contents: write
       pull-requests: write
