@@ -1,7 +1,7 @@
 # Caller for pedrobtz/r-actions, copied from its examples/coverage.yml.
 on:
-  pull_request:
-    types: [opened, synchronize, reopened, labeled, unlabeled]
+  # Main only, weekly and on demand: no pull request runs coverage
+  # (maintainer, 2026-12-31).
   # Weekly on main, in azr's Saturday slot, rather than on every push to it,
   # and on demand; the badge follows.
   schedule:
